@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Pernikahan</title>
+
+<style>
+body{
+    font-family: 'Segoe UI', sans-serif;
+    margin:0;
+    background:#f5f5ff;
+    color:#333;
+    text-align:center;
+}
+
+header{
+    background:url('https://images.unsplash.com/photo-1523438885200-e635ba2c371e');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    padding:120px 20px;
+}
+
+header h1{
+    font-size:50px;
+    margin:0;
+}
+
+section{
+    padding:60px 20px;
+}
+
+.couple{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    width:250px;
+}
+
+.event{
+    background:#ffe9e3;
+}
+
+button{
+    background:#e88d8d;
+    border:none;
+    padding:12px 20px;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#d46f6f;
+}
+
+footer{
+    background:#333;
+    color:white;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Rachmat Liansyah & Zalsabil Ayuzasky</h1>
+<p>Minggu, 20 Desember 2027</p>
+</header>
+
+<section>
+<h2>Mempelai</h2>
+
+<div class="couple">
+<div class="card">
+<h3>Rachmat Liansyah</h3>
+<p>Putra dari Bapak Sudarsono & Ibu Ely Susiyanti</p>
+</div>
+
+<div class="card">
+<h3>Zalsabil Ayuzasky</h3>
+<p>Putri dari Bapak Jasman & Alm Ibu .....</p>
+</div>
+</div>
+
+</section>
+
+<section class="event">
+<h2>Detail Acara</h2>
+
+<p><b>Akad Nikah</b></p>
+<p>20 Desember 2027</p>
+<p>09.00 WIB</p>
+
+<p><b>Resepsi</b></p>
+<p>20 Desember 2027</p>
+<p>11.00 WIB</p>
+
+<p>Gedung Serbaguna Ponorogo</p>
+</section>
+
+<section>
+<h2>Konfirmasi Kehadiran</h2>
+
+<input type="text" id="nama" placeholder="Nama Anda"><br><br>
+
+<button onclick="kirimRSVP()">Kirim RSVP</button>
+
+<p id="hasil"></p>
+
+</section>
+
+<footer>
+<p>Terima kasih atas doa dan kehadirannya</p>
+</footer>
+
+<script>
+function kirimRSVP(){
+    let nama = document.getElementById("nama").value;
+    if(nama==""){
+        alert("Silakan isi nama");
+    }else{
+        document.getElementById("hasil").innerHTML =
+        "Terima kasih " + nama + " sudah konfirmasi kehadiran ❤️";
+    }
+}
+</script>
+
+</body>
+</html>
